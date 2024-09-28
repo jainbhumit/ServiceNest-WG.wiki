@@ -17,3 +17,4 @@ This endpoint allows a new user to sign up as a householder, service provider, o
   "contact": "1234567891"
 }
 
+
