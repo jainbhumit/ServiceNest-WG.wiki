@@ -4,11 +4,11 @@
 
 #### **Get Available Services**
 
-This endpoint allows a householder to request a service.
+This endpoint allows a householder and admin to get all available services.
 
 - **Endpoint**: `GET /api/user/services`
 
-- **Description**: Request a new service.
+- **Description**: Get the services.
 
 - **Authentication**: Requires Bearer token.
 
