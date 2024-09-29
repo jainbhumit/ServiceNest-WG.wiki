@@ -11,6 +11,19 @@ This endpoint allows a service provider to update the status of a service reques
 
 - **Authentication**: Requires Bearer token.
 
+```curl
+curl --location --request PUT 'http://localhost:8080/api/provider/service/7597' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...' \
+--data '{
+ "name":"houseKeeping",
+ "description":"clean house",
+ "price":401,
+ "category":"HouseHold"
+
+}'
+```
+
 ### Path Parameters
 
 - `request_id` (string) - The ID of the service request to be updated.
