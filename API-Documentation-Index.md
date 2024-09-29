@@ -16,6 +16,7 @@ Welcome to the ServiceNest API documentation. This guide covers all the API endp
    - [Update Service Request](./Update-Service-Request)
    - [Cancel Service Request](./Cancel-Service-Request)
    - [View Bookings](./View-Bookings)
+   - [Approve Service Request](./Approve-Service-Request)
    - [Add Review](./Add-Review)
 4. [Provider Endpoints](./Provider-Endpoints)
    - [Add Service](./Add-Service)
@@ -29,4 +30,5 @@ Welcome to the ServiceNest API documentation. This guide covers all the API endp
    - [Delete Service](./Admin-Delete-Service)
    - [Fetch Reports](./Admin-Fetch-Reports)
    - [Deactivate User](./Admin-Deactivate-User)
-   
+6. [Householder and Provider Endpoint](./)
+   - [View Approved Request](./View-Approved-Requests)  
