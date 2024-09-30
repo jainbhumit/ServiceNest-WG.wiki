@@ -11,10 +11,15 @@ This endpoint allows a householder to add a review for a completed service.
 - **Authentication**: Requires Bearer token.
 
 ```curl
-curl -X POST "http://localhost:8080/api/user/reviews" \
--H "Authorization: Bearer <token>" \
--H "Content-Type: application/json" \
--d '{"service_id": "1950", "rating": 4, "comment": "Great service!"}'
+curl --location 'http://localhost:8080/api/householder/review' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cC...' \
+--data '{
+    "service_id":"7597",
+    "provider_id":"ab8ec7e7-2c2b-4786-9fd4-873074e09a1e",
+    "review_text":"Excellent great experience",
+    "rating":4
+}'
 
 ```
 ### Request Body
