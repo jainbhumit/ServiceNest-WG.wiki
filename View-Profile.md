@@ -28,6 +28,7 @@ curl -X GET "http://localhost:8080/api/user/profile" \
     "id": "user-id",
     "name": "John Doe",
     "email": "johndoe@gmail.com",
+    "password":"hashed password",
     "role": "Householder",
     "address": "123 Main St",
     "contact": "1234567891"
