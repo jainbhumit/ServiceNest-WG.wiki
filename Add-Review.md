@@ -4,7 +4,7 @@
 
 This endpoint allows a householder to add a review for a completed service.
 
-- **Endpoint**: `POST /api/user/reviews`
+- **Endpoint**: `POST /api/householder/review`
 
 - **Description**: Add a review for a service.
 
@@ -22,8 +22,9 @@ curl -X POST "http://localhost:8080/api/user/reviews" \
 ```json
 {
   "service_id": "1950",
-  "rating": 4,
-  "comment": "Great service!"
+  "provider_id":"sjcjacbsanc...",
+  "review_text":"good",
+  "rating": 4
 }
 ```
 ### Sucess Response
