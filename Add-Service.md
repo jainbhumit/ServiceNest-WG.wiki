@@ -5,7 +5,7 @@
 
 This endpoint allows a service provider to add a new service.
 
-- **Endpoint**: `POST /api/provider/services`
+- **Endpoint**: `POST /api/provider/service`
 
 - **Description**: Add a new service to the provider’s list.
 
