@@ -14,9 +14,9 @@ This endpoint allows a householder and admin to get all available services.
 
 ```curl
 curl --location 'http://localhost:8080/api/user/services' \
---header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdXRob3JpemVkIjp0cnVlLCJleHAiOjE3Mjc0NTM3MDQsInJvbGUiOiJIb3VzZWhvbGRlciIsInVzZXJfaWQiOiJjMTk1YzZjNS1kYjc5LTQyNmMtYjg2NS01YWRlMTk1OTk4YjAifQ.6vv1v8ToJiSnoM4Ic3UFGMx9EJPSfBXjggvzImrpf0Q'
+--header 'Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR....'
 ```
-### SuccessResponse
+### Success Response
 ```json
 {
   "status": "Success",
@@ -33,6 +33,7 @@ curl --location 'http://localhost:8080/api/user/services' \
   ]
 }
 ```
+### Error Response
 ```json
 
 {
