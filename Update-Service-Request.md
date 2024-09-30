@@ -32,7 +32,7 @@ curl -X PUT "http://localhost:8080/api/user/services/request" \
 ```json
 {
   "status": "Success",
-  "message": "Service request rescheduled successfully"
+  "message": "service request has been successfully rescheduled"
 }
 ```
 ### Error Response
