@@ -2,7 +2,7 @@
 
 This endpoint allows a householder to approve a service request.
 
-- **Endpoint**: `PATCH /api/user/services/request/{request_id}/approve`
+- **Endpoint**: `PUT /api/user/services/request/approve`
 
 - **Description**: Approve a service request from a service provider.
 
