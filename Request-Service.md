@@ -33,7 +33,7 @@ curl -X POST "http://localhost:8080/api/user/services/request" \
 ```json
 {
   "status": "Success",
-  "message": "Service request created successfully",
+  "message": "Service request successfully",
   "data": {
     "request_id": "6053"
   }
