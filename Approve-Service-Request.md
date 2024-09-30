@@ -27,7 +27,7 @@ curl -X PUT "http://localhost:8080/api/user/services/request/6053/approve" \
 ```json
 {
   "status": "Success",
-  "message": "Service request approved successfully"
+  "message": "Request approve successfully"
 }
 ```
 ### Error Response
