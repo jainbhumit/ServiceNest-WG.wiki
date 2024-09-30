@@ -2,7 +2,7 @@
 
 This endpoint allows a service provider to view all service requests.
 
-- **Endpoint**: `GET /api/provider/requests`
+- **Endpoint**: `GET /api/provider/service/requests`
 
 - **Description**: View all service requests for the provider.
 
@@ -19,14 +19,14 @@ curl -X GET "http://localhost:8080/api/provider/requests" \
   "status": "Success",
   "message": "Service requests fetched successfully",
   "data": [
-    {
-      "request_id": "1255",
-      "service_id": "1950",
-      "requested_time": "2024-09-22T12:49:02Z",
-      "scheduled_time": "2024-09-23T15:40:00Z",
-      "status": "Pending",
-      "approve_status": false
-    }
+   {
+       "request_id": "8169",
+       "service_name": "carpenter",
+       "service_id": "1950",
+       "requested_time": "2024-09-26T17:06:28Z",
+       "scheduled_time": "2024-09-23T15:40:00Z",
+       "address": "noida colony"
+    },
   ]
 }
 ```
