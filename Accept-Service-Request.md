@@ -20,12 +20,12 @@ curl --location 'http://localhost:8080/api/provider/service/requests' \
 }'
 ```
 ### Request
-
+```json
 {
     "request_id":"1234",
     "price":"700"
 }
-
+```
 ### Success Response
 
 ```json
