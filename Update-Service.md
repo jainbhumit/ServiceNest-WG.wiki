@@ -5,7 +5,7 @@
 
 This endpoint allows a service provider to update the status of a service request.
 
-- **Endpoint**: `PUT /api/provider/requests/{request_id}/status`
+- **Endpoint**: `PUT /api/provider/service/{service_id}`
 
 - **Description**: Update the status of a service request.
 
@@ -26,7 +26,7 @@ curl --location --request PUT 'http://localhost:8080/api/provider/service/7597' 
 
 ### Path Parameters
 
-- `request_id` (string) - The ID of the service request to be updated.
+- `service_id` (string) - The ID of the service to be updated.
 
 ### Request Body
 
