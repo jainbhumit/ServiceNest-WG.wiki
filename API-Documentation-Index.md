@@ -3,6 +3,7 @@
 Welcome to the ServiceNest API documentation. This guide covers all the API endpoints available for householders, service providers, admins, and public users.
 
 ## Index
+   - [Custom Error Code](./Custom-Code)
 
 1. [Public Endpoints](./Public-Endpoints)
    - [Sign Up](./Sign-Up)
