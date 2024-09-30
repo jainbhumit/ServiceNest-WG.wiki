@@ -5,7 +5,7 @@
 
 This endpoint allows a service provider to accept a service request from a householder.
 
-- **Endpoint**: `POST /api/provider/requests/{request_id}/accept`
+- **Endpoint**: `POST /api/provider/service/requests`
 
 - **Description**: Accept a pending service request.
 
@@ -26,12 +26,12 @@ curl --location 'http://localhost:8080/api/provider/service/requests' \
     "price":"700"
 }
 
-### Response
+### Success Response
 
 ```json
 {
   "status": "Success",
-  "message": "Service request accepted successfully"
+  "message": "Request accept successfully"
 }
 ```
 ### Error Response
